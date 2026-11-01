@@ -1,4 +1,5 @@
 <Solution>
-  <Project Path="aula125/aula125.csproj" />
-  <Project Path="aula126/aula126.csproj" />
+  <Project Path="aula125/aula125.csproj" Id="ab4164f8-bfcd-4905-88d8-5a5c138a8a64" />
+  <Project Path="aula126/aula126.csproj" Id="5dd06d31-1740-4204-aa18-ec5fb15cfea7" />
+  <Project Path="aula127/aula127.csproj" Id="9197856f-28d4-4e0a-8c49-5a08c04f449b" />
 </Solution>
