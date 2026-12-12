@@ -7,6 +7,29 @@ Professor: Gabriel Artigas Pierri e Danielle da Silva Maciel
 Tipo de ensino: Online  
 Carga horária: ~77h
 
+## Conteúdo
+
+### Seção 8 - Coleções do tipo array
+
+#### Aula 38 - Matriz - Array bidimensional
+
+Para se percorrer os elementos de uma matriz, não se usa a propriedade `Length`, porque ela pega o __tamanho__ da  
+matriz. Para pegar as dimensões da mesma, usa-se o método `GetLength()`, passando a dimensão (`0` ou `1`) que  
+se deseja obter os comprimentos.
+
+Exemplo:
+```csharp
+int [,] valores = new int[2,2];
+
+for (sbyte i = 0; i < valores.GetLength(0); i++) {
+    for (sbyte j = 0; j < valores.GetLength(1); j++) {
+
+        Console.WriteLine("[{0}, {1} => {2}]", i, j, valores[i, j]);
+
+    }
+}
+```
+
 ## Informações
 
 ### Seção 12 / Aula 079
